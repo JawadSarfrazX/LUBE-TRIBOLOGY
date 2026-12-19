@@ -1,0 +1,2 @@
+const styles = { Active: 'bg-green-100 text-green-700 dark:bg-green-500/15 dark:text-green-400', Pending: 'bg-amber-100 text-amber-700 dark:bg-amber-500/15 dark:text-amber-400', Inactive: 'bg-neutral-200 text-neutral-600 dark:bg-neutral-700 dark:text-neutral-300', Available: 'bg-green-100 text-green-700 dark:bg-green-500/15 dark:text-green-400', Loading: 'bg-orange-100 text-brand dark:bg-brand/15' }
+export default function Badge({ status }) { return <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${styles[status] || styles.Inactive}`}>{status}</span> }
